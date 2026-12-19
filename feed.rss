@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <atom:link href="https://www.youtube.com/watch?v=qdtjMWfYxek" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://www.youtube.com/watch?v=ftaXMKV3ffE" rel="self" type="application/rss+xml"/>
     <title>Youtube Trending</title>
     <link>https://www.youtube.com</link>
     <generator>json2rss</generator>
