@@ -1,10 +1,30 @@
 <?xml version="1.0" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <atom:link href="https://www.youtube.com/watch?v=ftaXMKV3ffE" rel="self" type="application/rss+xml"/>
+    <atom:link href="#" rel="self" type="application/rss+xml"/>
     <title>Youtube Trending</title>
-    <link>https://www.youtube.com</link>
+    <link>#</link>
     <generator>json2rss</generator>
+    <item>
+      <guid>https://www.youtube.com/watch?v=2IE9igiIXtY</guid>
+      <link>https://www.youtube.com/watch?v=2IE9igiIXtY</link>
+      <title>Detroit Lions vs. Dallas Cowboys | 2023 Week 17 Game Highlights</title>
+      <description><![CDATA[<img align="right" hspace="5" src="https://i.ytimg.com/vi/2IE9igiIXtY/mqdefault.jpg"/>Watch live local and primetime games, NFL RedZone, and NFL Network on Plus.NFL.com<br/><br/>Check out our other channels:<br/>NFL Mundo <a href="https://www.youtube.com/mundonfl" target="_blank">https://www.youtube.com/mundonfl</a><br/>NFL Brasil <a href="https://www.youtube.com/c/NFLBrasilOficial" target="_blank">https://www.youtube.com/c/NFLBrasilOficial</a><br/>NFL UK <a href="https://www.youtube.com/channel/UCVe0dAja_vZCmvfHXjtdRQA" target="_blank">https://www.youtube.com/channel/UCVe0dAja_vZCmvfHXjtdRQA</a> <br/>NFL Fantasy Football <a href="https://www.youtube.com/nflfantasyfootball" target="_blank">https://www.youtube.com/nflfantasyfootball</a><br/>NFL Play Football <a href="https://www.youtube.com/playfootball" target="_blank">https://www.youtube.com/playfootball</a><br/>NFL Throwback <a href="http://www.youtube.com/nflvault" target="_blank">http://www.youtube.com/nflvault</a><br/>NFL Films <a href="http://www.youtube.com/nflfilms" target="_blank">http://www.youtube.com/nflfilms</a><br/>NFL Network <a href="http://www.youtube.com/nflnetwork" target="_blank">http://www.youtube.com/nflnetwork</a><br/><br/>#NFL #Football #AmericanFootball]]></description>
+      <pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate>
+      <author>NFL</author>
+      <media:thumbnail url="https://i.ytimg.com/vi/2IE9igiIXtY/mqdefault.jpg"/>
+      <itunes:duration>815</itunes:duration>
+    </item>
+    <item>
+      <guid>https://www.youtube.com/watch?v=w1D_Ycqqzmg</guid>
+      <link>https://www.youtube.com/watch?v=w1D_Ycqqzmg</link>
+      <title>20 WOMEN VS 1 RAPPER: BOW WOW</title>
+      <description><![CDATA[<img align="right" hspace="5" src="https://i.ytimg.com/vi/w1D_Ycqqzmg/mqdefault.jpg"/>Want to be in my next video? Follow me on Instagram <a href="https://www.instagram.com/avery.b/" target="_blank">https://www.instagram.com/avery.b/</a> 📸<br/><br/>🔥 Get access to my exclusive community where I teach self-mastery, YouTube growth, and how to make money online. <a href="https://www.skool.com/youtuberuniversity/about" target="_blank">https://www.skool.com/youtuberuniversity/about</a><br/><br/>📲 FOLLOW MY SOCIALS:<br/>- Instagram: <a href="https://www.instagram.com/avery.b/" target="_blank">https://www.instagram.com/avery.b/</a><br/>- Vlog Channel: <a href="https://www.youtube.com/@DailyAvery" target="_blank">https://www.youtube.com/@DailyAvery</a><br/>- Personal Development:https://www.youtube.com/@ABAcademy99<br/><br/>📩 Business Inquiries: averybcollabs@gmail.com<br/><br/>🔔 Subscribe and turn on notifications so you never miss a video!<br/><br/>#AveryB]]></description>
+      <pubDate>Thu, 21 Dec 2023 00:00:00 +0000</pubDate>
+      <author>AveryB</author>
+      <media:thumbnail url="https://i.ytimg.com/vi/w1D_Ycqqzmg/mqdefault.jpg"/>
+      <itunes:duration>2196</itunes:duration>
+    </item>
   </channel>
 </rss>
 
